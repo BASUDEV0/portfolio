@@ -8,6 +8,7 @@ import {
     AiFillInstagram,
 } from 'react-icons/ai'
 import { FaTelegramPlane } from 'react-icons/fa'
+import { Link } from 'react-router-dom'
 
 const Footer = () => {
     return (
@@ -78,13 +79,13 @@ const Footer = () => {
                         >
                             <AiFillFacebook size={24} />
                         </a>
-                        <a
-                            href="https://instagram.com"
+                        <Link
+                            to="https:/instagram.com"
                             aria-label="Instagram"
                             className="text-gray-200 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full hover:bg-white/10 transition"
                         >
                             <AiFillInstagram size={24} />
-                        </a>
+                        </Link>
                     </ul>
                 </div>
             </div>

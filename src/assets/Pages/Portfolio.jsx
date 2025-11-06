@@ -8,20 +8,21 @@ import proj3 from '../images/proj12.png';
 import { FaGithub } from "react-icons/fa";
 import { HiOutlineExternalLink } from 'react-icons/hi';
 import { FiChevronDown } from 'react-icons/fi';
+import { Link } from 'react-router-dom';
 
 const projects = [
     {
-        title: "Ecommerce Digital Products",
-        desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+        title: "Responsive E-Commerce Website with React & Tailwind",
+        desc: "A modern e-commerce web application built using React, Tailwind CSS, and Vite, designed for a smooth and responsive shopping experience. The website allows users to explore a wide range of products with clean UI, dynamic routing, and mobile-friendly layouts.",
         devstack: "MongoDB, Express, React, Node.js",
-        link: '#',
-        git: "#",
+        link: 'https://ec-products-website-o12e.vercel.app',
+        git: "",
         src: proj1,
-        type: "full stack"
+        type: "frontend"
     },
     {
-        title: "Portfolio Website",
-        desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+        title: "Personal Portfolio – React, Tailwind & Framer Motion",
+        desc: 'Modern developer portfolio featuring interactive animations, clean design, and a responsive layout built with React, Tailwind CSS, and Framer Motion.',
         devstack: "React, TailwindCSS",
         link: '#',
         git: "#",
@@ -29,13 +30,13 @@ const projects = [
         type: "frontend"
     },
     {
-        title: "Interactive E-Learning Platform",
-        desc: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+        title: "Modern Landing Page Website",
+        desc: "A responsive and elegant landing page built with React and Tailwind CSS, designed for fast performance and smooth user experience. The layout focuses on clean visuals, modern typography, and seamless animations for a professional web presence.",
         devstack: "MongoDB, Express, React, Node.js",
-        link: '#',
+        link: 'https://website-landing-page01.vercel.app',
         git: "#",
         src: proj2,
-        type: "full stack"
+        type: "frontend"
     }
 ];
 
@@ -68,7 +69,7 @@ const Portfolio = () => {
                                 className="p-4 sm:p-6 flex justify-between items-center cursor-pointer bg-black/20 border border-white/10"
                                 onClick={() => toggleExpand(index)}
                             >
-                                <h3 className='text-lg sm:text-xl md:text-2xl font-semibold'>{project.title}</h3>
+                                <h3 className='text-lg sm:text-xl md:text-2xl font-semibold '>{project.title}</h3>
                                 <div className="flex items-center space-x-2 sm:space-x-4">
                                     <span className='text-xl sm:text-2xl md:text-3xl font-light text-emerald-300'>
                                         0{index + 1}
@@ -93,19 +94,19 @@ const Portfolio = () => {
                                             <img
                                                 src={project.src}
                                                 alt={project.title}
-                                                className='w-full md:w-1/2 h-48 sm:h-56 md:h-64 object-cover rounded-lg'
+                                                className='w-full py-2 md:w-1/2 h-48 sm:h-56 md:h-64 object-cover rounded-lg'
                                             />
                                             <div className="flex-1">
-                                                <p className='text-white/70 mb-3 sm:mb-4 text-sm sm:text-base'>{project.desc}</p>
+                                                <p className='text-white/70 mb-3 mt-3 sm:mb-4 text-sm sm:text-base'>{project.desc}</p>
                                                 <p className='text-emerald-400/70 font-medium mb-3 sm:mb-4 capitalize text-sm sm:text-base'>{project.type}</p>
 
                                                 <div className="flex items-center space-x-4 text-xl">
-                                                    <a href={project.link} target="_blank" rel="noopener noreferrer" className='text-emerald-400 hover:text-blue-300 transition-colors'>
-                                                        <HiOutlineExternalLink />
-                                                    </a>
-                                                    <a href={project.git} target="_blank" rel="noopener noreferrer" className='text-emerald-400 hover:text-blue-300 transition-colors'>
+                                                    <Link to={project.link} target="_blank" rel="noopener noreferrer" className='text-emerald-400 hover:text-blue-300 transition-colors'>
+                                                         <HiOutlineExternalLink />
+                                                    </Link>
+                                                    <Link to={project.git} target="_blank" rel="noopener noreferrer" className='text-emerald-400 hover:text-blue-300 transition-colors'>
                                                         <FaGithub />
-                                                    </a>
+                                                    </Link>
                                                 </div>
                                             </div>
                                         </div>

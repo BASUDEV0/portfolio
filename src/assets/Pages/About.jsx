@@ -15,7 +15,8 @@ const About = () => {
             {/* Top 3 Cards */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
                 {/* Background */}
-                <div className='border border-white/20 rounded-lg p-6'>
+                <div className='border border-white /20 rounded-lg p-6
+                transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-emerald-300/20'>
                     <h3 className='text-xl sm:text-2xl font-bold mb-2'>01. Background</h3>
                     <p className='text-white/60 mb-6 text-sm sm:text-base'>
                         I’m a passionate Front-End Developer skilled in HTML, CSS, Tailwind CSS, JavaScript, and React.
@@ -36,7 +37,8 @@ const About = () => {
                 </div>
 
                 {/* Expertise */}
-                <div className='border border-white/20 rounded-lg p-6'>
+                <div className='border border-white /20 rounded-lg p-6
+                transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-emerald-300/20'>
                     <h3 className='text-xl sm:text-2xl font-bold mb-2'>02. Expertise</h3>
                     <p className='text-white/60 text-sm sm:text-base'>
                         I specialize in building responsive and user-friendly web applications using Tailwind CSS,
@@ -52,7 +54,8 @@ const About = () => {
                 </div>
 
                 {/* Skills */}
-                <div className="border border-white/20 rounded-lg p-6">
+                <div className="border border-white /20 rounded-lg p-6
+                transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-emerald-300/20">
                     <h3 className='text-xl sm:text-2xl font-bold mb-2'>03. Skills</h3>
                     <p className="text-white/60 mb-4 text-sm sm:text-base">
                         I’m proficient in a wide range of technologies and constantly expanding my skill set
@@ -72,8 +75,8 @@ const About = () => {
                         <div className='border border-white/20 rounded-lg p-3'>
                             <h4 className='text-emerald-300 font-medium mb-2'>Backend</h4>
                             <ul className='text-white/60 space-y-1 text-sm'>
-                                <li>SQL</li>
                                 <li>Node.js</li>
+                                <li>Express Js</li>
                             </ul>
                         </div>
                     </div>

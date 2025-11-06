@@ -5,7 +5,7 @@ import { AiOutlineMenu, AiOutlineClose } from 'react-icons/ai'
 
 const navlinks = [
     { title: "About", path: "#about" },
-    { title: "Portfolio", path: "#portfolio" },
+    { title: "Projects", path: "#portfolio" },
     { title: "Stack", path: "#stack" },
     { title: "Contact", path: "#contact" }, // fixed path
 ]
